@@ -1,56 +1,81 @@
-# 👋 Hi, I'm Govind Khedkar 
+# Hi, I'm Govind Khedkar 👋
 
-🎓 **Final Year Engineering Student**  
-🤖 **Aspiring Software Developer**  
-💡 Passionate about building intelligent systems and solving real-world problems using code.
+Computer Science Engineering graduate (2026) with hands-on software development experience through an internship and personal projects.
 
----
+My primary focus is **C++ development**, with a strong foundation in Object-Oriented Programming, Data Structures & Algorithms, STL, and problem solving. I also have practical experience in full-stack development using Angular, TypeScript, Node.js, REST APIs, and SQL.
 
-## 🛠️ Skills & Technologies
+I enjoy understanding how software works, solving programming problems, and building reliable, maintainable applications.
 
-**Languages:**  
-C • C++ • Python • Java • HTML • CSS • JavaScript
+## 🛠️ Technical Skills
 
-**Frameworks & Libraries:**  
-Scikit-learn • TensorFlow • Keras • Pandas • NumPy • Flask
+**Programming Languages**
+- C++
+- JavaScript
+- TypeScript
+- Python
+- Java
+- SQL
 
-**Tools:**  
-VS Code • Git • GitHub • Google Colab
+**Core Computer Science**
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- STL
+- Problem Solving
+- DBMS
 
----
+**Frameworks & Technologies**
+- Qt 6 Widgets
+- Angular
+- Node.js
+- Express.js
+- REST APIs
+- TypeORM
+
+**Databases**
+- MySQL
+- SQLite
+
+**Tools**
+- Git & GitHub
+- CMake
+- Qt Creator
+- VS Code
 
 ## 🚀 Featured Projects
 
-- **NOVA Assistant**  
-  *A smart AI voice assistant built using Python.*
+### 1. TaskManager
+A desktop task management application built using C++17 and Qt 6 Widgets.
 
-- **Flashcard Generator**  
-  *A collaborative flashcard-based study tool.*
+- Object-oriented application architecture
+- Task creation, editing, deletion and status management
+- Search and filtering
+- JSON-based local data persistence
+- Input validation and error handling
 
----
+**Technologies:** C++17, Qt 6 Widgets, CMake, JSON
 
-## 🌱 Interests
+[Repository](https://github.com/govind-khedkar/TaskManager) | [Download v1.0.0](https://github.com/govind-khedkar/TaskManager/releases/tag/v1.0.0)
 
-- Coding cool tools  
-- Applying logic to solve problems in code  
-- Exploring Artificial Intelligence and Machine Learning  
-- **Solving math problems through logic-first thinking and digital system concepts like logic gates and elimination strategies**
+### 2. Ecommerce Project
+A full-stack e-commerce application developed using Angular and Node.js.
 
----
+- Frontend development
+- Backend API integration
+- Database operations
 
-## 📊 GitHub Stats
+**Technologies:** Angular, TypeScript, Node.js, REST APIs, SQL
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=govind-khedkar&show_icons=true&theme=radical" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=govind-khedkar&layout=compact&theme=radical" />
-</p>
+[View Repository](https://github.com/govind-khedkar/ecommerce-project)
 
+## 🌱 Currently Focusing On
 
----
+- Modern C++ and programming fundamentals
+- Data Structures & Algorithms
+- C++ code quality, refactoring and performance
+- Software design and development
 
-## ✨ Personal Quote
+## 🔗 Connect With Me
 
-> "Code is the closest thing we have to magic." ✨
-
----
+- [LinkedIn](https://www.linkedin.com/in/govind-khedkar/)
+- [LeetCode](https://leetcode.com/govind-khedkar/)
+- [GitHub](https://github.com/govind-khedkar)
