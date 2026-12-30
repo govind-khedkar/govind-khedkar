@@ -57,4 +57,4 @@ A full-stack e-commerce application developed using Angular and Node.js.
 ## 🔗 Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/govind-khedkar/)
-- [LeetCode](https://leetcode.com/govind-khedkar/)
+- [LeetCode](https://leetcode.com/u/govind-khedkar/)
